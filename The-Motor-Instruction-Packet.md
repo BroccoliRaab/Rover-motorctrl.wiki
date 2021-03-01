@@ -1,4 +1,8 @@
-# The Packet
+# The Motor Instruction Packet
+
+The Motor Instruction Packet is a 5 Byte packet sent to the Arduino from the Jetson board over serial. It contains all the information on how the motors will move. The Arduino interprets this packet and tells the motors how to move. 
+
+It has the following structure.
 
 |Byte 1|Byte 2|Byte 3|Byte 4|Byte 5|
 |---|---|---|---|---|
