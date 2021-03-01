@@ -15,7 +15,7 @@ The four least significant bits determine the direction the motors will turn.
 
 In the following example all motors will be turning forward
 
-|Unused|Unused|Unused|Unused| Front Left Motor| Front Right Motor|  Rear Left Motor|  Rear Left Motor| 
+|Unused|Unused|Unused|Unused| Front Left Motor| Front Right Motor|  Rear Left Motor|  Rear Right Motor| 
 |---|---|---|---|---|---|---|---|
 |0|0|0|0|1|1|1|1|
 
