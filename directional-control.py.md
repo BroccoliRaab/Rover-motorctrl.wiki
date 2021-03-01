@@ -42,7 +42,7 @@ Numpad notation refers to the directions as if they were laid out on a keyboard 
 |4|`[0b0110, speed, speed, speed, speed]`|
 |5|`[0b0101, speed, speed, speed, speed]`|
 |6|`[0b1001, speed, speed, speed, speed]`|
-|7|`[0b1111, speed, speed, speed, speed]`|
+|7|`[0b1111, 0, speed, speed, 0]`|
 |8|`[0b1111, speed, speed, speed, speed]`|
-|9|`[0b1111, speed, speed, speed, speed]`|
+|9|`[0b1111, speed, 0, 0, speed]`|
 |0|`[0b1010, speed, speed, speed, speed]`|
